@@ -1,1 +1,1 @@
-meu-site
+TechNews-2.0
